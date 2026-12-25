@@ -74,7 +74,7 @@ const METHOD_MAP: Record<string, MethodHandler> = {
   // Agent contract (used by the MCP tools)
   manifest: (app) => app.manifest(),
   find: (app, p) => {
-    if (!app.find) throw new Error('E_FIND: this app version has no find(); update @atrotos/vio')
+    if (!app.find) throw new Error('E_FIND: this app version has no find(); update @elicondigital/vio')
     return app.find(p.query as string)
   },
   see: (app, p) => app.see(p),

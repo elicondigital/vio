@@ -1,6 +1,6 @@
-import { createApp, defineComponent } from '@atrotos/vio'
-import { defineCatalog, defineSpecView } from '@atrotos/vio/spec'
-import { connectDevtools } from '@atrotos/vio-devtools/client'
+import { createApp, defineComponent } from '@elicondigital/vio'
+import { defineCatalog, defineSpecView } from '@elicondigital/vio/spec'
+import { connectDevtools } from '@elicondigital/vio-devtools/client'
 
 // Generated-UI demo: the page starts empty. An agent reads the catalog from
 // app.manifest().docs and fills the view with app.patchState('Screen', ops)

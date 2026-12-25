@@ -7,7 +7,7 @@ An AI-agent-first frontend framework. Components are pure data structures. State
 **JSON-to-DOM rendering** — Components return `{ tag, props, children }` trees. No templates, no JSX.
 
 ```ts
-import { defineComponent } from '@atrotos/vio'
+import { defineComponent } from '@elicondigital/vio'
 
 const Greeting = defineComponent({
   name: 'Greeting',
@@ -28,7 +28,7 @@ const Greeting = defineComponent({
 ## Quick Start
 
 ```ts
-import { createApp, defineComponent } from '@atrotos/vio'
+import { createApp, defineComponent } from '@elicondigital/vio'
 
 const App = defineComponent({
   name: 'App',
@@ -121,7 +121,7 @@ store: {
 Agents can describe a screen as a flat JSON spec instead of writing code. A **catalog** lists the trusted components (and HTML tags) a spec may use; every spec is validated before it touches the DOM.
 
 ```ts
-import { defineCatalog, defineSpecView } from '@atrotos/vio/spec'
+import { defineCatalog, defineSpecView } from '@elicondigital/vio/spec'
 
 const catalog = defineCatalog({
   components: { Badge: { component: Badge, doc: 'Status label', props: { 'label!': 'string', tone: ['info', 'warn'] } } }
@@ -191,7 +191,7 @@ app.destroy()
 
 ## Devtools (MCP)
 
-`@atrotos/vio-devtools` is a companion package that exposes a running Vio app to AI agents via the [Model Context Protocol](https://modelcontextprotocol.io). An MCP-capable client (Claude Code, Cursor, etc.) can read state, dispatch actions, navigate routes, and inspect the component tree — all from the terminal.
+`@elicondigital/vio-devtools` is a companion package that exposes a running Vio app to AI agents via the [Model Context Protocol](https://modelcontextprotocol.io). An MCP-capable client (Claude Code, Cursor, etc.) can read state, dispatch actions, navigate routes, and inspect the component tree — all from the terminal.
 
 **Architecture:** MCP Server (stdio) ↔ WebSocket Bridge ↔ Browser Client
 
@@ -200,7 +200,7 @@ app.destroy()
 1. **Browser side** — connect the devtools client in your app entry:
 
 ```ts
-import { connectDevtools } from '@atrotos/vio-devtools/client'
+import { connectDevtools } from '@elicondigital/vio-devtools/client'
 
 const app = createApp({ /* ... */ })
 app.mount()
@@ -263,7 +263,7 @@ Only one page is driven at a time: the newest page to connect wins, and `vio sta
 3. **Full introspection** — Agents can see every mounted component, its state, and props via `getComponentTree()`.
 4. **Full control** — `see`, `act`, `invoke`, `assert`, plus `setState`, `dispatch`, `navigate`, `batch`.
 5. **Serializable output** — Trees, state, and events are plain data (functions are dropped from introspection). Works over any transport.
-6. **MCP-ready** — Connect `@atrotos/vio-devtools` and any MCP client can control your app live.
+6. **MCP-ready** — Connect `@elicondigital/vio-devtools` and any MCP client can control your app live.
 
 ## License
 
