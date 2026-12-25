@@ -1,6 +1,17 @@
 {
-  "name": "@atrotos/vio",
-  "version": "2.0.0",
+  "name": "@elicondigital/vio",
+  "version": "3.0.0",
+  "description": "The AI-agent-first frontend framework",
+  "license": "MIT",
+  "homepage": "http://vio.elicon.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elicondigital/vio.git",
+    "directory": "packages/vio"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "main": "dist/vio.cjs",
   "module": "dist/vio.js",

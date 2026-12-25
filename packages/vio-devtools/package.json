@@ -1,6 +1,17 @@
 {
-  "name": "@atrotos/vio-devtools",
-  "version": "0.1.0",
+  "name": "@elicondigital/vio-devtools",
+  "version": "0.2.0",
+  "description": "CLI and MCP devtools that let AI agents inspect and control a running Vio app",
+  "license": "MIT",
+  "homepage": "http://vio.elicon.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elicondigital/vio.git",
+    "directory": "packages/vio-devtools"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "bin": {
     "vio-devtools": "./dist/cli.js",

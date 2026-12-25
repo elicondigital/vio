@@ -1,5 +1,5 @@
-import { createApp, defineComponent } from '@atrotos/vio'
-import { connectDevtools } from '@atrotos/vio-devtools/client'
+import { createApp, defineComponent } from '@elicondigital/vio'
+import { connectDevtools } from '@elicondigital/vio-devtools/client'
 
 // --- Types ---
 
